@@ -1,0 +1,7 @@
+# quantization config
+enabled: true
+backend: "fbgemm"
+
+qat_epochs: 10                # epoch for fake-quantization adaptation
+calibration_steps: 200        # steps to calibrate min-max ranges
+input_shape: [1, 3, 640, 640] # tensor graph

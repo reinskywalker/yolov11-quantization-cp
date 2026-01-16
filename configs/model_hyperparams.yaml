@@ -1,0 +1,13 @@
+# model
+base_model: "yolo11s.pt"  # pretrained weights
+img_size: 640
+
+# hyperparameters
+epochs: 50
+batch_size: 16       # based on vram
+workers: 4           # worker for dataloaders
+device: "0"          # "0" = GPU, "cpu" = CPU
+optimizer: "AdamW"   # adaptive + weight decay
+lr0: 1e-2            # learning rate
+patience: 10         # stop early 
+seed: 42             # seed / abilitgy to reproduce

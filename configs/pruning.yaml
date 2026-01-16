@@ -1,0 +1,9 @@
+# structural pruning config
+enabled: true
+method: "l1_norm"       # criteria :: L1, L2, FPGM
+target_sparsity: 0.3    # 30% channel removal
+global_pruning: true    # dependency graph analysis
+
+# post-pruning retrain
+finetune_epochs: 20
+finetune_lr: 1e-3       # lower LR to preserve remaining weights

@@ -1,0 +1,27 @@
+# core framework
+torch>=2.0.0
+torchvision>=0.15.0
+ultralytics>=8.3.0
+
+# compression & optimization
+torch-pruning>=1.3.0
+onnx>=1.14.0
+onnxruntime>=1.16.0
+
+# data processing & utilities
+numpy
+pandas
+pyyaml
+tqdm
+opencv-python
+scipy
+
+# visualization & notebook
+ipykernel
+matplotlib
+seaborn
+tensorboard
+
+# dev tools
+black
+flake8

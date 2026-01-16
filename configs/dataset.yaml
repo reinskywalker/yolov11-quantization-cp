@@ -1,0 +1,11 @@
+# data interface
+path: ../data/road_damage 
+train: train/images
+val: valid/images
+test: test/images
+
+# class definition
+nc: 2
+names:
+  0: pothole
+  1: crack
