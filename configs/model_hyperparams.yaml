@@ -1,5 +1,6 @@
 # model
-base_model: "yolo11s.pt"  # pretrained weights
+base_model: "../artifacts/weights/yolo11s.pt"  # small - pretrained
+# base_model: "../artifacts/weights/yolo11n.pt"  # nano - pretrained
 img_size: 640
 
 # hyperparameters
