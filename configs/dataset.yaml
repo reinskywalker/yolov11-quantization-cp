@@ -1,7 +1,8 @@
 # data interface
-path: ../data/road_damage 
+# Use path relative to project root (this file lives in configs/)
+path: ../data/road_damage/RDD_SPLIT
 train: train/images
-val: valid/images
+val: val/images
 test: test/images
 
 # class definition
@@ -9,3 +10,6 @@ nc: 2
 names:
   0: pothole
   1: crack
+
+
+  

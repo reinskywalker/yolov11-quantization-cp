@@ -1,6 +1,76 @@
+﻿# sensitive credentials
 kaggle.json
 .env
+*.key
+*.pem
+EXPERIMENT_GUIDE.md
+FINAL_RESEARCH_EVIDENCE.md
+# python
 __pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# model weights and artifacts
 *.pt
+*.pth
+*.onnx
+*.tflite
+*.pb
 artifacts/
+runs/
+weights/
+
+# datasets
 data/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.webp
+*.mp4
+*.avi
+
+# IDE and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# logs and temp
+*.log
+*.tmp
+temp/
+tmp/
+
+# research outputs (optional - uncomment if you want to track these)
+# *.md
+# *.json

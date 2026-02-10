@@ -33,7 +33,7 @@ def download_from_kaggle(dataset_slug: str):
             
             total_size = int(r.headers.get('content-length', 0))
             
-            block_size = 1024 # 1024 byte a chunk
+            block_size = 1024
             
             print(f"starting download ({total_size / (1024**3):.2f} GB)...")
             
@@ -49,7 +49,7 @@ def download_from_kaggle(dataset_slug: str):
                     f.write(chunk)
                     bar.update(len(chunk))
                     
-        print("\n✅ Download Complete!")
+        print("\nDownload Complete!")
 
     except KeyboardInterrupt:
         print("\ndownload interrupted.")
@@ -71,7 +71,6 @@ def download_from_kaggle(dataset_slug: str):
                     
         print(f"success, dataset is ready at {target_dir}")
         
-        # Opsional: Hapus zip
         # os.remove(zip_path)
 
     except Exception as e:

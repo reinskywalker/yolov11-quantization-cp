@@ -19,7 +19,6 @@ class ConfigLoader:
 
         merged_config = {}
         
-        # required config files
         config_files = [
             "dataset.yaml",
             "model_hyperparams.yaml",
