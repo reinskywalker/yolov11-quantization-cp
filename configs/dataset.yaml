@@ -1,6 +1,6 @@
 # data interface
-# Use path relative to project root (this file lives in configs/)
-path: ../data/road_damage/RDD_SPLIT
+# Use absolute path to avoid resolution issues
+path: D:/Documents/Repository/yolov11-quantization-cp/data/road_damage/RDD_SPLIT
 train: train/images
 val: val/images
 test: test/images
